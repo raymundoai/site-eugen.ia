@@ -8,8 +8,8 @@ export function ContactPage() {
           <p className="kicker">Contato</p>
           <h1>Fale com a Eugênia.</h1>
           <p>
-            Em poucos minutos a Eugênia mapeia seu cenário e agenda o diagnóstico gratuito com nosso time. Sem formulário. Sem
-            espera. Sem compromisso.
+            Em poucos minutos a Eugênia mapeia seu cenário e encaminha o diagnóstico com nosso time. Sem formulário longo. Sem
+            espera.
           </p>
         </div>
       </section>
@@ -38,8 +38,8 @@ export function ContactPage() {
                 </li>
                 <li>
                   <strong>WhatsApp</strong>
-                  <a href="https://api.whatsapp.com/send/?phone=555100000000" target="_blank" rel="noreferrer" data-cursor="action">
-                    (51) 0000-0000
+                  <a href="https://api.whatsapp.com/send/?phone=5551900000000" target="_blank" rel="noreferrer" data-cursor="action">
+                    (51) 90000-0000
                   </a>
                 </li>
                 <li>
